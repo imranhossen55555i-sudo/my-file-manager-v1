@@ -1,0 +1,6 @@
+{
+  "name": "My File Manager",
+  "description": "Matrix-themed Personal Android File Manager & Archive Manager with encrypted cloud backup, offline Room sync, and multi-format media & APK viewers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
